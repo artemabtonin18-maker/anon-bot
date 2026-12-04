@@ -5,7 +5,7 @@ from contextlib import closing
 from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, ContextTypes, filters
 
-TOKEN = os.environ["BOT_TOKEN"]
+TOKEN = os.environ["9186387855:AAGicvIb3hkI4jYOsjv3kYqlRdm5O39AnLY"]
 DB_PATH = os.environ.get("DB_PATH", "bot.db")
 AUTHOR = "@wida19"
 
